@@ -21,7 +21,7 @@ defusedxml==0.7.1
 duckdb==1.5.2
 executing==2.2.1
 fastjsonschema==2.21.2
-filelock==3.29.0
+filelock==4.3.0
 fonttools==4.63.0
 fqdn==1.5.1
 fsspec==2026.6.0
@@ -99,7 +99,7 @@ scipy==1.17.1
 seaborn==0.13.2
 Send2Trash==2.1.0
 six==1.17.0
-soupsieve==3.0.4
+soupsieve==4.0
 stack-data==0.6.3
 sympy==1.13.1
 terminado==0.18.1
@@ -107,7 +107,7 @@ threadpoolctl==3.6.0
 tinycss2==1.4.0
 torch==2.13.0
 torchvision==0.20.1
-tornado==6.5.9
+tornado==6.6.1
 tqdm==4.67.1
 traitlets==5.15.0
 typing_extensions==4.15.0
